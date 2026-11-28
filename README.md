@@ -1,4 +1,4 @@
-# Tarkova-Cola 4.0.1
+# Tarkova-Cola 4.0.2
 *Call of Duty Zombies Perk-a-Colas for SPT*
 
 Compatible with: **SPT 4.1.x** (single player, Not guaranteed to work with Fika, Report issues on SPT Page/Here). Optional: **VisitAPI 1.3.5+** for the storyline.
@@ -6,6 +6,9 @@ Compatible with: **SPT 4.1.x** (single player, Not guaranteed to work with Fika,
 > El README del zip (Package/README.md) está en español e inglés.
 
 ---
+
+## Hotfix 4.0.2
+- Fixed weapon textures that looked black or patchy (Peacekeeper, Voyak and others) when the game's Texture Quality is not on High. The textures shrunk in 4.0.1 were missing their smallest mipmaps.
 
 ## Hotfix 4.0.1
 - **Maps Expanded** support: perk machines, Der Wunderfizz, the Mystery Box, TEDD, the power switch and Death Perception marks also show on its map. Contributed by **mattpsvreis** (PR #2, thanks!).

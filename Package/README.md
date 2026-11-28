@@ -1,4 +1,4 @@
-# Tarkova-Cola 4.0.1
+# Tarkova-Cola 4.0.2
 
 **Perk-a-Colas de Call of Duty Zombies para SPT** · *Call of Duty Zombies Perk-a-Colas for SPT*
 
@@ -8,6 +8,9 @@ Opcional / Optional: **VisitAPI 1.3.5+** (para la historia y las misiones / for 
 ---
 
 ## Español
+
+### Hotfix 4.0.2
+- Arregladas las texturas de armas que se veían negras o con manchas (Peacekeeper, Voyak y otras) cuando la calidad de texturas del juego no está en Alta. A las texturas reducidas en la 4.0.1 les faltaban los mipmaps más pequeños.
 
 ### Hotfix 4.0.1
 - Compatibilidad con **Maps Expanded**: las máquinas de perks, Der Wunderfizz, la Caja Misteriosa, TEDD, el interruptor de la luz y las marcas de Death Perception también salen en su mapa. Aportado por **mattpsvreis** (PR #2, ¡gracias!).
@@ -538,6 +541,9 @@ Un efecto **muy fuerte** para cada perk. Solo puedes llevar **uno** equipado (en
 ---
 
 ## English
+
+### Hotfix 4.0.2
+- Fixed weapon textures that looked black or patchy (Peacekeeper, Voyak and others) when the game's Texture Quality is not on High. The textures shrunk in 4.0.1 were missing their smallest mipmaps.
 
 ### Hotfix 4.0.1
 - **Maps Expanded** support: perk machines, Der Wunderfizz, the Mystery Box, TEDD, the power switch and Death Perception marks also show on its map. Contributed by **mattpsvreis** (PR #2, thanks!).

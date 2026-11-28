@@ -6,6 +6,8 @@
 
 Drink a perk in raid and it stays active until the raid ends. Level each perk up with the XP you earn, complete challenges to unlock augments, and pair them with drawbacks. The build you equip changes what you chase in raid and which playstyle fits you.
 
+**4.0.2:** fixed black/patchy weapon textures on lower Texture Quality settings.
+
 **4.0.1:** Maps Expanded support (thanks mattpsvreis!) and a smaller download.
 
 **4.0 "The Last Round" is out: the last big update, and the biggest one.** 6 new perks, 6 more Black Ops 7 weapons, Black Ops animations, machines on every map, compatibility with lots of mods and much more. See below.
